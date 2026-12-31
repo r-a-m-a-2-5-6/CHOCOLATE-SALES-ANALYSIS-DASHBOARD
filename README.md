@@ -81,7 +81,7 @@ Based on the dashboard:
 
 ## 🖼️ Dashboard Preview
 
-![Chocolate Sales Power BI Dashboard](images/dashboard.png)
+![Chocolate Sales Power BI Dashboard](SCREENSHOTS/Screenshot 2026-12-31 070437.png)
 
 ## 📁 Repository Structure
 
