@@ -79,9 +79,9 @@ Based on the dashboard:
 6. Orange Choco and Drinking Coco were among the highest revenue-generating products.
 7. October experienced a significant decline in monthly sales compared to the preceding months.
 
-## 🖼️ Dashboard Preview
+## 📊 Dashboard Preview
 
-![Chocolate Sales Power BI Dashboard](SCREENSHOTS/Screenshot 2026-12-31 070437.png)
+![Chocolate Sales Power BI Dashboard](SCREENSHOTS/Screenshot%202026-12-31%20070437.png)
 
 ## 📁 Repository Structure
 
